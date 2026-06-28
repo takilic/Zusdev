@@ -1,0 +1,6 @@
+{
+  "name": "IPTV Smarters",
+  "description": "Ultra premium IPTV streaming dashboard featuring custom HLS.js ExoPlayer playback, glassmorphism UI, Favorites, History, Parental Controls, and a timeline-based EPG TV Guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
